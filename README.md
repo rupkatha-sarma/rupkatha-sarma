@@ -1,4 +1,4 @@
-# Hi, I'm Rupkatha 👋
+# Hi, I'm Rupkatha 
 
 ### Computer Science Student | Lifelong Learner
 
@@ -8,18 +8,18 @@ I'm interested in understanding how things work under the hood and turning what 
 
 ---
 
-## 🧠 What I'm Learning
+## What I'm Learning
 
-* 💻 **Computer Science fundamentals** — currently working through [CS50x](https://cs50.harvard.edu/x/)
-* 🐍 **Python** — programming fundamentals and practical applications
-* 🌐 **Git & GitHub** — version control and collaborative development
-* 🔐 **Cybersecurity** — exploring the fundamentals of security
-* 🧩 **Problem solving & algorithms** — gradually building my DSA foundation
-* 🚀 **Software development** — learning by building projects
+* **Computer Science fundamentals** — currently working through [CS50x](https://cs50.harvard.edu/x/)
+* **Python** — programming fundamentals and practical applications
+* **Git & GitHub** — version control and collaborative development
+* **Cybersecurity** — exploring the fundamentals of security
+* **Problem solving & algorithms** — gradually building my DSA foundation
+* **Software development** — learning by building projects
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -35,15 +35,15 @@ I'm interested in understanding how things work under the hood and turning what 
 
 ---
 
-## 🔨 Projects
+## Projects
 
-### 💰 Expense Tracker
+### Expense Tracker
 
 A console-based application for recording and managing personal expenses.
 
 **Tech:** Python
 
-### 📚 Book Club Management System
+### Book Club Management System
 
 A team-based programming project focused on managing books and club-related information.
 
@@ -54,7 +54,7 @@ A team-based programming project focused on managing books and club-related info
 
 ---
 
-## 📚 Currently Working On
+## Currently Working On
 
 ```text
 CS50
@@ -72,7 +72,7 @@ Software Engineering
 
 ---
 
-## 🎯 My Goals
+## My Goals
 
 * Build a strong foundation in computer science
 * Become confident with data structures and algorithms
@@ -84,19 +84,19 @@ Software Engineering
 
 ---
 
-## 🌱 Beyond Coding
+## Beyond Coding
 
 I also enjoy:
 
-* 🎨 Creative work & design
-* 🧩 Problem solving
-* 📖 Learning new subjects
-* 🌍 Exploring opportunities in technology and education
-* 🤝 Working with teams and participating in tech communities
+* Creative work & design
+* Problem solving
+* Learning new subjects
+* Exploring opportunities in technology and education
+* Working with teams and participating in tech communities
 
 ---
 
-## 📊 GitHub Journey
+## GitHub Journey
 
 I'm still early in my journey, so this profile is going to grow alongside my skills.
 
@@ -104,7 +104,7 @@ I'm still early in my journey, so this profile is going to grow alongside my ski
 
 ---
 
-### 💬 Let's Connect
+### Let's Connect
 
 I'm always interested in meeting people who are learning, building, and experimenting with technology.
 
